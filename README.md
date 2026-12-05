@@ -5,6 +5,31 @@ A full-stack, real-time IPL-style player auction platform built to run a live, m
 The platform was used for a live SPIT campus auction event with **200+ participants**. It was designed around a practical event requirement: auction state must remain consistent while multiple teams and display clients follow the same auction in real time.
 
 <p align="center">
+  <a href="frontend/public/bg/stadium.png">
+    <img src="frontend/public/bg/stadium.png" alt="IPL Auction stadium visual" width="720" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="frontend/public/auction_logo.jpg">
+    <img src="frontend/public/auction_logo.jpg" alt="IPL Auction logo" width="180" />
+  </a>
+</p>
+
+## Visual assets
+
+The repository includes the event branding, stadium artwork, franchise marks and auction power-card artwork. Each image is clickable to open its original file.
+
+| Stadium and event branding | Auction player card |
+|---|---|
+| [![Stadium background](frontend/public/bg/stadium.png)](frontend/public/bg/stadium.png) | [![Player card](frontend/public/cards/full_card_kohli.png)](frontend/public/cards/full_card_kohli.png) |
+
+| Auction power cards | Franchise marks |
+|---|---|
+| [![Final Strike](frontend/public/power_cards/FINAL_STRIKE.png)](frontend/public/power_cards/FINAL_STRIKE.png) | [![Mumbai Indians](frontend/public/teams/mi.png)](frontend/public/teams/mi.png) |
+| [![Bid Freezer](frontend/public/power_cards/BID_FREEZER.png)](frontend/public/power_cards/BID_FREEZER.png) | [![Chennai Super Kings](frontend/public/teams/csk.png)](frontend/public/teams/csk.png) |
+
+<p align="center">
   <a href="https://ipl-auction-2026-room1.vercel.app/"><strong>Live application</strong></a>
   ·
   <a href="https://github.com/tanujb03/IPL-AUCTION-2026"><strong>Source code</strong></a>
